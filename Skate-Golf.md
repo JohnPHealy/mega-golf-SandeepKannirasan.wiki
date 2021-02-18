@@ -3,7 +3,7 @@
 
 
 
-Preview of the Game
+Preview of the Game - SkateGolf
 # SkateGolf
 ## Introduction
 <p>**SkateGolf** is a single-player desktop game created by Sandeep Kannirasan as a part of the Game system assignment under the guidance of Professor John P. Healy for the Master's program at Technological University Dublin. The game was conceptualised and developed within a time span of 2 weeks starting from 5th Feb - 18th Feb 2021.
